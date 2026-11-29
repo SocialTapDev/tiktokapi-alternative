@@ -1,0 +1,8 @@
+{
+  "name": "socialtap-guide-examples",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "socialtap": "^1"
+  }
+}
